@@ -1,3 +1,5 @@
+![Voyage Trends](logo-oficial-voyage-trends.webp)
+
 I need help: mentor
 
 Voyagetrends-enterprise is the foundation and the trunk.
