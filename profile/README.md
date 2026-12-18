@@ -1,4 +1,4 @@
-![Voyage Trends](logo-oficial-voyage-trends.webp)
+<p align="center"><img src="logo-oficial-voyage-trends.webp" alt="Voyage Trends" width="400"></p>
 
 I need help: mentor
 
