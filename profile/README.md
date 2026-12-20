@@ -1,26 +1,30 @@
-<p align="center"><img src="logo-oficial-voyage-trends.webp" alt="Voyage Trends" width="400"></p>
+<p align="center"><img src="logo-oficial-voyage-trends.webp" alt="VoyageTrends LLC" width="400"></p>
 
-I need help: mentor
+# VoyageTrends LLC
 
-Voyagetrends-enterprise is the foundation and the trunk.
-Voyage means fashion, style and class. Trends means trends,
-world, travel and discoveries.
+🌐 **Sitio oficial / Official website:** [voyagetrends.net](https://voyagetrends.net)
 
-Our goal: take AI with us to discover different cultures and
-worlds, places others do not go — exploring realities, bringing
-out talents, building projects with clarity in one single place.
+---
 
-We are looking for a mentor who understands this purpose and
-can guide us: organizing our projects, templates and themes,
-open source, credits and collaboration, all in one place.
+## Nuestra misión · Our mission
 
-Everything in one place: voyagetrends-enterprise.
-GitHub: github.com/voyagetrends-enterprise
+> **Love, peace, and inclusion** · **Amor, paz e inclusión**
 
-## Licencia
+VoyageTrends LLC is an online business creating digital products, designs and experiences inspired by travel, the ocean and discovery — made to bring people together with love, peace, and inclusion.
 
-Licencia: doble licencia MIT o Apache-2.0, a elección de quien lo use. Todo el código empieza y termina en GitHub-voyagetrends-enterprise.
+VoyageTrends LLC es un negocio en línea que crea productos digitales, diseños y experiencias inspiradas en los viajes, el océano y el descubrimiento, para unir a las personas con amor, paz e inclusión.
 
-Atribución: Voyagetrends.l.l.c. Gratificación y AI credits a quienes aporten con respeto a la casa.
+## Nuestros valores · Our values
 
-Feedback bienvenido: deja tu comentario o propuesta con respeto a la casa.
+- 💛 **Amor / Love**
+- 🕊️ **Paz / Peace**
+- 🤝 **Inclusión / Inclusion**
+
+## Contacto · Contact
+
+- Soporte / Support: **support@voyagetrends.net**
+- Información / General inquiries: **info@voyagetrends.net**
+
+---
+
+© VoyageTrends LLC
