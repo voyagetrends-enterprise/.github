@@ -1,7 +1,7 @@
 # Política de seguridad / Security Policy
 
-En **VoyageTrends LLC** nos tomamos en serio la seguridad.
-**VoyageTrends LLC** takes security seriously.
+En **VoyageTrends** nos tomamos en serio la seguridad.
+**VoyageTrends** takes security seriously.
 
 ## Reportar una vulnerabilidad / Reporting a vulnerability
 
